@@ -5,12 +5,11 @@
 \usepackage{amsthm}
 \usepackage{enumitem}
 \usepackage{geometry}
-\geometry{a4paper, margin=2.5cm} % 调整页边距，视觉更舒展
+\geometry{a4paper, margin=2.5cm}
 
-% --- 定理环境设置 ---
 \theoremstyle{plain}
 \newtheorem{theorem}{定理}[section]
-\newtheorem{corollary}{推论}[theorem] % 推论通常依附于定理编号
+\newtheorem{corollary}{推论}[theorem]
 
 \theoremstyle{definition}
 \newtheorem{definition}{定义}[section]
@@ -20,7 +19,6 @@
 \newtheorem{remark}{注}[section]
 \newtheorem{conclusion}{结论}[section]
 
-% 自定义“解”环境
 \newenvironment{solution}{\begin{proof}[解]\renewcommand{\qedsymbol}{$\blacksquare$}}{\end{proof}}
 
 \begin{document}
